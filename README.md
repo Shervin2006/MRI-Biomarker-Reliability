@@ -33,6 +33,6 @@ The first command checks known answers and invalid inputs. The second writes thr
 
 In a local copy, increase site A's unreported count from 20 to 60. Predict which outputs will change before rerunning `run.R`. The selection curve stays fixed because assessed counts are unchanged. The bounds widen. Restore the original CSV before running the fixed-example tests again.
 
-## Scope and credits
+## Research context and scope
 
-Shervin Shoureshi contributed the research context from undergraduate work on NIID literature screening, data extraction and imaging synthesis. ChatGPT generated the standalone R implementation, synthetic counts, checks, illustration and documentation. This educational project uses no patient records, unpublished results or source articles. Its numbers are illustrative and do not estimate NIID prevalence, sensitivity or specificity.
+Shervin Shoureshi contributed the research context from undergraduate work on NIID literature screening, data extraction and imaging synthesis. This educational project uses no patient records, unpublished results or source articles. Its numbers are illustrative and do not estimate NIID prevalence, sensitivity or specificity.
